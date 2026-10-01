@@ -1,0 +1,39 @@
+name: PC Checker Windows acceptance
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scanner/**'
+      - '.github/workflows/windows-acceptance.yml'
+  workflow_dispatch:
+    inputs:
+      interactive_runner:
+        description: 'Use an already configured, interactive, non-admin Windows runner'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: ${{ inputs.interactive_runner && fromJSON('["self-hosted","Windows","pc-checker-interactive"]') || 'windows-2022' }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: scanner/go.mod
+          cache-dependency-path: scanner/go.sum
+      - name: Build and verify the genuine Windows executable
+        shell: pwsh
+        run: ./scanner/windows-tests/run-acceptance.ps1
+      - name: Preserve evidence, including failures and blocked checks
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pc-checker-windows-evidence-${{ github.run_id }}
+          path: scanner/windows-evidence/
+          if-no-files-found: error
+          retention-days: 14

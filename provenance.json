@@ -1,0 +1,183 @@
+{
+  "kind": "Windows acceptance input snapshot",
+  "embeddedInterface": "scanner/ui/desktop.html",
+  "browserMockUsed": false,
+  "realWindowsValidationCompleted": false,
+  "files": [
+    {
+      "path": "scanner/README.md",
+      "bytes": 5067,
+      "sha256": "7e100c9ccfd653b68dde0b8ddda68843ad5471fab83360f7ff7677e1b1f95c13"
+    },
+    {
+      "path": "scanner/WINDOWS-TRYOUT.txt",
+      "bytes": 4025,
+      "sha256": "47aa5e2377d78e57a11b591bc66374cb5eccb8efb7fb587c9aea0b243c1cbb3b"
+    },
+    {
+      "path": "scanner/app.manifest",
+      "bytes": 545,
+      "sha256": "5b3dccd92a235b8a9d18178d2292fb9d92374e695cb5c05d4bbec5064402512b"
+    },
+    {
+      "path": "scanner/app_windows_amd64.syso",
+      "bytes": 732,
+      "sha256": "3bd1cd85a7ae2e171bc3f3f1b8365fd522b311a100987a9d0f6a9cbd38dce35e"
+    },
+    {
+      "path": "scanner/desktop_state.go",
+      "bytes": 7368,
+      "sha256": "888fe5ee536d0a63844dfe90ff133a62d33d43354e6119f2ae8bd30fe36c307e"
+    },
+    {
+      "path": "scanner/desktop_state_test.go",
+      "bytes": 11515,
+      "sha256": "18a461e4f77aa3c293818c7a675d8ff9788fc8fdd655d41af76034ece578f455"
+    },
+    {
+      "path": "scanner/go.mod",
+      "bytes": 262,
+      "sha256": "50804b8428b36c42991dba95d264e434da36c5db81c4cffa42b01c5bce7defea"
+    },
+    {
+      "path": "scanner/go.sum",
+      "bytes": 774,
+      "sha256": "8175b672bfd7759825ceef49fef8caccdf486039a34a576107ec79abef847f94"
+    },
+    {
+      "path": "scanner/main_desktop_windows.go",
+      "bytes": 5405,
+      "sha256": "c00785cf4421f787d578e1a8d1ffe5124860f81b00442d55d4abf28a56798e40"
+    },
+    {
+      "path": "scanner/main_other.go",
+      "bytes": 162,
+      "sha256": "3da25b7411a9e1aa8c1fcf9a70ceea3b7fcb74ea23f81839f83f0a6e99a1e661"
+    },
+    {
+      "path": "scanner/main_windows.go",
+      "bytes": 13854,
+      "sha256": "7a40705f2d9e862f40640547473d10e423a931d4825f9e0d46356040b63fa9bb"
+    },
+    {
+      "path": "scanner/native_progress_windows.go",
+      "bytes": 7823,
+      "sha256": "b3d6fe21cc08b9606fe800458ce501778479fa199f0bfb0af7d024e1d9ff20ca"
+    },
+    {
+      "path": "scanner/platform_other.go",
+      "bytes": 427,
+      "sha256": "cbb6b9189a026c7e5fe57d549d282f91dc4a5ab503e759ef5d795a4f2510e455"
+    },
+    {
+      "path": "scanner/platform_windows.go",
+      "bytes": 1954,
+      "sha256": "edd4ba36b4f5feef408dee691ce57bc7ba5aac5491d81dbca75916bd3fa8fa24"
+    },
+    {
+      "path": "scanner/report.go",
+      "bytes": 512,
+      "sha256": "ddae87d2327ce9b12b97944e0580c5ecdf78d3e0efb9f03ef1afeb6fec6963ae"
+    },
+    {
+      "path": "scanner/scan.go",
+      "bytes": 15186,
+      "sha256": "38c0662c43bd3ec8b962d0cba4ac3ff20646d330f23b11d586e25a05df13fc06"
+    },
+    {
+      "path": "scanner/scan_test.go",
+      "bytes": 10873,
+      "sha256": "9a6dbbca7c0215ab1e1b06c03692c414a26b67507c94f7f5b68f818fe89f5c87"
+    },
+    {
+      "path": "scanner/windows_acceptance_test.go",
+      "bytes": 12365,
+      "sha256": "d7e9234aac3156013c74054706c172a3b8ef61dbb0e26d2c2031e9c9372f20bc"
+    },
+    {
+      "path": "scanner/ui/desktop.html",
+      "bytes": 806801,
+      "sha256": "60815a84709914580f4c9b9b5cee96031c7073c84f897edc87395ed897ca5e61"
+    },
+    {
+      "path": "scanner/windows-tests/acceptance-ui.ps1",
+      "bytes": 63263,
+      "sha256": "8a9c0daaf074e98721fb50188df2810271bf0023722c34a361559d4f4481cec9"
+    },
+    {
+      "path": "scanner/windows-tests/run-acceptance.ps1",
+      "bytes": 5459,
+      "sha256": "f4751c3d305b111207f37f876e48e61610faac894af1db201069f5e5093d9bbf"
+    },
+    {
+      "path": "scanner/windows-tests/README.md",
+      "bytes": 4120,
+      "sha256": "f8bd555597180a8bee3da805f7f5639d9e86c6f87a4bdc1bb53cf2e40c4ee0d1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4120,
+      "sha256": "f8bd555597180a8bee3da805f7f5639d9e86c6f87a4bdc1bb53cf2e40c4ee0d1"
+    },
+    {
+      "path": "windows-acceptance.yml",
+      "bytes": 1186,
+      "sha256": "ccfd4098a477e04901def603be83abb5dfa960769a2e0fb8d8f51a7dc5b8ea6e"
+    },
+    {
+      "path": "scanner/ui/font-licenses/dmsans-OFL.txt",
+      "bytes": 4482,
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+    },
+    {
+      "path": "scanner/ui/font-licenses/ibmplexsansarabic-OFL.txt",
+      "bytes": 4456,
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    },
+    {
+      "path": "scanner/ui/font-licenses/spacemono-OFL.txt",
+      "bytes": 4392,
+      "sha256": "8e4ee42b2553e1e01504e61cb0d46d148cd8c9e5eacaa3622a7df2d4f2955b9f"
+    },
+    {
+      "path": "interface-source/App.tsx",
+      "bytes": 13099,
+      "sha256": "fda590074a87ace702514379f2b895e4156260a1a9dfdf4b710aa703abf0e62c"
+    },
+    {
+      "path": "interface-source/DesktopScanScreen.tsx",
+      "bytes": 15959,
+      "sha256": "037c0cc0f47923c69902b1d2e7939923d5d9cd0a66148e8c6074bfd039cddc75"
+    },
+    {
+      "path": "interface-source/desktopBridge.ts",
+      "bytes": 1772,
+      "sha256": "95f11abf0070eff58bcbee29aa48a65828666ea67b1e857a42a92cedf43326bc"
+    },
+    {
+      "path": "interface-source/ScanStartScreen.tsx",
+      "bytes": 9143,
+      "sha256": "a5070e3d7bca4869ee48104d1ec489a0057ee0f99219cd2148da6ba1248843bf"
+    },
+    {
+      "path": "interface-source/previewLines.ts",
+      "bytes": 745,
+      "sha256": "71c14b4ba76db8d55df5ed7da54b1e04c14e67deb7a999f8c7d31c1c034f485d"
+    },
+    {
+      "path": "interface-source/main.tsx",
+      "bytes": 446,
+      "sha256": "e7e03b61f962dc1787ea029d4941424475455366b5a4f079c8fcb4f5df4d076c"
+    },
+    {
+      "path": "interface-source/index.css",
+      "bytes": 35583,
+      "sha256": "96de7a2126c87f0a22337c7f077ae846ba0d2f2d3c45706b1585ff952f1f636c"
+    },
+    {
+      "path": "interface-source/components/error-boundary.tsx",
+      "bytes": 2735,
+      "sha256": "c1ea4d88be8cd206a46bd87f19edf025b2504a70a2b65cd9c438e4a0e62dafe0"
+    }
+  ]
+}
